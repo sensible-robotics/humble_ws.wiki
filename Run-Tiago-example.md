@@ -23,7 +23,7 @@ and then sourced with:
 
 ```
 cd src/sandbox_ws
-source install/setup.bash`
+source install/setup.bash
 ```
 
 where **sandbox_container** is the name of your currently docker container (replace as needed)
