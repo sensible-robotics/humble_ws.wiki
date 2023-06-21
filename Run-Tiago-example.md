@@ -10,7 +10,8 @@ ros2 launch robots_config tiago_config.launch.py
 
 2. Launch IK test: 
 
-```cd src/sandbox_ws
+```
+cd src/sandbox_ws
 source install/setup.bash
 ros2 launch jose jose_markers.launch.py
 ```
